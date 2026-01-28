@@ -1,0 +1,84 @@
+#section {
+  background-color: rgb(44, 41, 41);
+  background-image: url(../img/Без\ названия\ \(1\).jpg);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 250px;
+}
+
+.text {
+  h1 {
+    color: white;
+    padding-bottom: 30px;
+  }
+  p {
+    color: whitesmoke;
+    padding-bottom: 30px;
+  }
+  button {
+    width: 120px;
+    height: 40px;
+    color: whitesmoke;
+    background-color: rgb(10, 70, 10);
+  }
+}
+
+.left-text {
+  conacts {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 12px;
+  }
+}
+
+.contacs {
+  display: flex;
+  gap: 30px;
+  padding-top: 200px;
+}
+
+.contact1 {
+  h4 {
+    color: whitesmoke;
+  }
+  a {
+    text-decoration: none;
+    color: grey;
+  }
+}
+
+.contact2 {
+  h4 {
+    color: whitesmoke;
+  }
+  a {
+    text-decoration: none;
+    color: grey;
+  }
+}
+
+.contact3 {
+  h4 {
+    color: whitesmoke;
+  }
+  a {
+    text-decoration: none;
+    color: grey;
+  }
+}
+
+.right-img {
+  img {
+    background-color: rgb(44, 41, 41);
+  }
+}

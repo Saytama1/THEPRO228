@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+#header {
+  background-color: black;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.left-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  img {
+    width: 15px;
+  }
+  p {
+    color: white;
+    display: flex;
+  }
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  li {
+    a {
+      text-decoration: none;
+      color: whitesmoke;
+    }
+  }
+}
+#section1 {
+  background-color: rgb(14, 13, 13);
+}
+
+.section1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-top: 40px;
+}
+
+.left-img {
+  padding-left: 60px;
+  img {
+    width: 400px;
+  }
+}
+
+.left-about {
+  h1 {
+    color: white;
+    padding: 15px 0;
+  }
+  p {
+    padding: 15px 0;
+    color: grey;
+  }
+  button {
+    color: white;
+    width: 150px;
+    height: 40px;
+    background-color: rgb(9, 108, 9);
+  }
+}
+
+.btn {
+  margin-top: 15px;
+}
+
+.line {
+  width: 620px;
+  height: 2px;
+  background-color: white;
+}
+
+.information {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.age {
+  span {
+    color: white;
+  }
+}
+
+.from {
+  span {
+    color: white;
+  }
+}
+#card {
+  padding: 50px 0;
+  background-color: #000;
+}
+
